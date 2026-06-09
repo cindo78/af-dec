@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>房颤智能检测系统</title><link rel="stylesheet" href="/static/css/style.css"/></head><body><header class="topbar">
+  <a href="/home" class="brand">
+    <div class="logo">AF</div>
+    <div>
+      <h1>房颤智能检测系统</h1>
+      <p>基于多频带交互与自步学习的 ECG 辅助检测平台</p>
+    </div>
+  </a>
+  <nav class="nav">
+    <a data-nav="home" href="/home">首页</a>
+    <a data-nav="detect" href="/detect">检测</a>
+    <a data-nav="reports" href="/reports">个人中心</a>
+    <a data-nav="community" href="/community">社区</a>
+    <a data-nav="notifications" href="/notifications">通知</a>
+  </nav>
+  <div class="userbar">
+    <span id="userStatus">加载中...</span>
+    <button id="logoutBtn" class="ghost">退出</button>
+  </div>
+</header>
+<main class="layout"><section class="card"><div class="result-head"><div><h2>互动通知</h2><p class="muted">别人点赞或评论你的帖子后，会在这里显示。</p></div><div><span class="status-pill">未读 <b id="unreadCount">0</b></span></div></div><div class="actions"><button id="markAllReadBtn" class="ghost">全部标为已读</button></div></section><section class="card"><div id="notificationList" class="list"></div></section></main>
+<div id="toast" class="toast hidden"></div><script src="/static/js/common.js"></script><script src="/static/js/notifications.js"></script></body></html>

@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>房颤智能检测系统</title><link rel="stylesheet" href="/static/css/style.css"/></head><body><header class="topbar">
+  <a href="/home" class="brand">
+    <div class="logo">AF</div>
+    <div>
+      <h1>房颤智能检测系统</h1>
+
+    </div>
+  </a>
+  <nav class="nav">
+    <a data-nav="home" href="/home">首页</a>
+    <a data-nav="detect" href="/detect">检测</a>
+    <a data-nav="reports" href="/reports">个人中心</a>
+    <a data-nav="community" href="/community">社区</a>
+    <a data-nav="notifications" href="/notifications">通知</a>
+  </nav>
+  <div class="userbar">
+    <span id="userStatus">加载中...</span>
+    <button id="logoutBtn" class="ghost">退出</button>
+  </div>
+</header>
+<main class="layout">
+  <section class="hero card">
+    <div><h2>ECG 房颤辅助筛查与报告管理平台</h2><p>上传单通道心电信号，系统自动调用房颤检测模型，输出诊断结果、置信度和疑似房颤区间，并生成结构化报告。</p><a href="/detect"><button>开始检测</button></a></div>
+    <div class="hero-box"><div class="pulse-line"></div><strong>AF Screening</strong><span>ECG · Model · Report</span></div>
+  </section>
+  <div class="grid-3">
+    <article class="card info-card"><h3>什么是房颤？</h3><p>房颤是常见心律失常之一，表现为心房电活动紊乱，常伴随心率不齐、心悸、胸闷等症状。</p></article>
+    <article class="card info-card"><h3>为什么要早筛？</h3><p>房颤可能增加卒中等风险，早期筛查有助于及时就医、规范评估和长期管理。</p></article>
+    <article class="card info-card"><h3>系统能做什么？</h3><p>系统提供 ECG 上传、模型检测、疑似片段标注、报告保存、帖子管理和互动通知，适合科研演示与辅助筛查。</p></article>
+  </div>
+</main>
+<div id="toast" class="toast hidden"></div><script src="/static/js/common.js"></script><script src="/static/js/home.js"></script></body></html>

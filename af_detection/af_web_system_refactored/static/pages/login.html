@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>房颤智能检测系统</title><link rel="stylesheet" href="/static/css/style.css"/></head><body>
+<main class="login-shell">
+  <section class="card login-card">
+    <div class="login-info">
+      <div class="login-badge">AF</div>
+      <h2>欢迎使用房颤智能检测系统</h2>
+      <p>登录后可上传 ECG 心电信号，进行房颤辅助筛查、查看检测报告并参与社区分享。</p>
+      <div class="login-tips"><span>账号登录</span><span>昵称展示</span><span>报告管理</span><span>社区通知</span></div>
+    </div>
+    <div class="login-form-panel">
+      <h2>账号登录</h2>
+      <p class="muted">账号用于登录，系统内展示你设置的用户名/昵称。</p>
+      <div class="form-group"><label>账号</label><input id="account" inputmode="numeric" maxlength="11" placeholder="请输入11位数字账号"/></div>
+      <div class="form-group"><label>密码</label><input id="password" type="password" inputmode="numeric" placeholder="请输入至少6位数字密码"/></div>
+      <div class="actions"><button id="loginBtn" type="button">登录</button><button id="openRegisterBtn" type="button" class="secondary">注册新账号</button></div>
+    </div>
+  </section>
+</main>
+<div id="registerModal" class="modal hidden">
+  <div class="modal-card">
+    <button id="registerModalClose" type="button" class="modal-close">×</button>
+    <h2>注册新账号</h2>
+    <p class="muted">账号必须为11位数字；密码至少6位数字；用户名用于登录后展示。</p>
+    <div class="form-group"><label>账号</label><input id="regAccount" inputmode="numeric" maxlength="11" placeholder="请输入11位数字账号"/></div>
+    <div class="form-group"><label>用户名/昵称</label><input id="regDisplayName" maxlength="20" placeholder="例如：小花"/></div>
+    <div class="form-group"><label>密码</label><input id="regPassword" type="password" inputmode="numeric" placeholder="请输入至少6位数字密码"/></div>
+    <div class="form-group"><label>确认密码</label><input id="regPassword2" type="password" inputmode="numeric" placeholder="请再次输入密码"/></div>
+    <div class="actions"><button id="registerCancelBtn" type="button" class="ghost">取消</button><button id="registerSubmitBtn" type="button">确认注册</button></div>
+  </div>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script src="/static/js/common.js"></script><script src="/static/js/auth.js"></script>
+</body></html>

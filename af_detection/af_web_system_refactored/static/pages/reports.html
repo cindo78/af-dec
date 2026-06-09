@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>房颤智能检测系统</title><link rel="stylesheet" href="/static/css/style.css"/></head><body><header class="topbar">
+  <a href="/home" class="brand">
+    <div class="logo">AF</div>
+    <div>
+      <h1>房颤智能检测系统</h1>
+      <p>基于多频带交互与自步学习的 ECG 辅助检测平台</p>
+    </div>
+  </a>
+  <nav class="nav">
+    <a data-nav="home" href="/home">首页</a>
+    <a data-nav="detect" href="/detect">检测</a>
+    <a data-nav="reports" href="/reports">个人中心</a>
+    <a data-nav="community" href="/community">社区</a>
+    <a data-nav="notifications" href="/notifications">通知</a>
+  </nav>
+  <div class="userbar">
+    <span id="userStatus">加载中...</span>
+    <button id="logoutBtn" class="ghost">退出</button>
+  </div>
+</header>
+<main class="layout">
+  <section class="card"><h2>个人信息</h2><div class="grid-3"><div><label>登录账号</label><p id="accountText" class="muted">--</p></div><div><label>当前用户名</label><p id="displayNameText" class="muted">--</p></div><div></div></div><div class="grid-3"><div><label>新用户名/昵称</label><input id="newDisplayName" placeholder="不修改可留空"/></div><div><label>新密码</label><input id="newPassword" type="password" inputmode="numeric" placeholder="不修改可留空"/></div><div class="center-bottom"><button id="updateProfileBtn">保存修改</button></div></div></section>
+  <section class="grid-2 uneven"><div class="card"><h2>历史检测报告</h2><div id="reportList" class="list"></div></div><div class="card"><h2>报告详情</h2><div id="reportDetail" class="detail muted">请选择左侧报告查看详情。</div></div></section>
+</main>
+<div id="toast" class="toast hidden"></div><script src="/static/js/common.js"></script><script src="/static/js/reports.js"></script></body></html>

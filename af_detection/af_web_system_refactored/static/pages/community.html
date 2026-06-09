@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>房颤智能检测系统</title><link rel="stylesheet" href="/static/css/style.css"/></head><body><header class="topbar">
+  <a href="/home" class="brand">
+    <div class="logo">AF</div>
+    <div>
+      <h1>房颤智能检测系统</h1>
+      <p>基于多频带交互与自步学习的 ECG 辅助检测平台</p>
+    </div>
+  </a>
+  <nav class="nav">
+    <a data-nav="home" href="/home">首页</a>
+    <a data-nav="detect" href="/detect">检测</a>
+    <a data-nav="reports" href="/reports">个人中心</a>
+    <a data-nav="community" href="/community">社区</a>
+    <a data-nav="notifications" href="/notifications">通知</a>
+  </nav>
+  <div class="userbar">
+    <span id="userStatus">加载中...</span>
+    <button id="logoutBtn" class="ghost">退出</button>
+  </div>
+</header>
+<main class="layout">
+  <section class="grid-2 uneven">
+    <div class="card"><h2>发布社区分享</h2><p class="muted">分享检测体验、健康管理经验或科普内容。可匿名分享。</p><div class="share-form"><input id="shareTitle" placeholder="分享标题"/><textarea id="shareContent" placeholder="分享内容"></textarea><label><input id="shareAnon" type="checkbox"/> 匿名分享</label><button id="createShareBtn">发布分享</button></div></div>
+    <div class="card share-list-card">
+    <h2>公开分享列表</h2>
+     <div id="shareList" class="list share-list-scroll"></div>
+    </div>
+  </section>
+<section class="community-full-row">
+  <div class="card my-post-card">
+    <div class="section-head">
+      <div>
+        <h2>我的帖子管理</h2>
+        <p class="muted">你可以隐藏或删除自己发布的帖子。</p>
+      </div>
+    </div>
+
+    <div id="myShareList" class="my-post-scroll"></div>
+  </div>
+</section>
+
+<div id="shareDetail" class="card hidden"></div>
+</main>
+<div id="toast" class="toast hidden"></div><script src="/static/js/common.js"></script><script src="/static/js/community.js"></script></body></html>
